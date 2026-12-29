@@ -1,0 +1,63 @@
+========================================================================
+CAPGEMINI SPARKATHON INDIA — WEEK 1 BASELINE EXECUTION REPORT
+Student: PRAVEEN M | Reg No: 7376252AD280 | Dept: AI & DS (II Year)
+========================================================================
+
+[Day 2] Runtime Environment Verification
+  - python_version : 3.12.16
+  - platform       : Linux-6.18.65-x86_64-with-glibc2.39
+  - implementation : CPython
+
+[Day 3] Variables, Data Types & Formatted I/O
+  - student_name        : 'PRAVEEN M'          (type: str)
+  - register_no         : '7376252AD280'       (type: str)
+  - completed_days      : 5                    (type: int)
+  - weekly_target_hours : 7.5                  (type: float)
+  - is_pbl_student      : True                 (type: bool)
+  - hours_per_day       : 1.5                  (type: float)
+  Formatted Output : Student: PRAVEEN M (7376252AD280) | Days: 5 | Target Hours: 7.5 h (1.50 h/day) | PBL Track: True
+
+[Day 4] Five Conditional & Loop Exercises
+  1. Number Classifier:
+       -7 -> Negative Odd
+        0 -> Zero (Even)
+       12 -> Positive Even
+       25 -> Positive Odd
+  2. Grade Calculator:
+      95 -> Grade O
+      82 -> Grade A+
+      74 -> Grade A
+      61 -> Grade B+
+      50 -> Grade B
+      42 -> Grade U (Needs Improvement)
+  3. FizzBuzz (1 to 15):
+     1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz, 13, 14, FizzBuzz
+  4. Prime Number Checker:
+       1 -> Not Prime
+       2 -> Prime
+      17 -> Prime
+      21 -> Not Prime
+      97 -> Prime
+     100 -> Not Prime
+  5. Fibonacci Sequence (first 10 terms):
+     [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+
+[Day 5] Baseline Performance Benchmark
+  Primes found in [2, 10,000] : 1229 (expected: 1229)
+  Execution time              : 3.441 ms
+========================================================================
+Status: ALL WEEK 1 BASELINE EXERCISES EXECUTED SUCCESSFULLY.
+
+=== UNIT TESTS ===
+test_benchmark_primes_count (test_baseline.TestCapgeminiWeek1Baseline.test_benchmark_primes_count) ... ok
+test_day3_types (test_baseline.TestCapgeminiWeek1Baseline.test_day3_types) ... ok
+test_exercise_1_classifier (test_baseline.TestCapgeminiWeek1Baseline.test_exercise_1_classifier) ... ok
+test_exercise_2_grade_calculator (test_baseline.TestCapgeminiWeek1Baseline.test_exercise_2_grade_calculator) ... ok
+test_exercise_3_fizzbuzz (test_baseline.TestCapgeminiWeek1Baseline.test_exercise_3_fizzbuzz) ... ok
+test_exercise_4_is_prime (test_baseline.TestCapgeminiWeek1Baseline.test_exercise_4_is_prime) ... ok
+test_exercise_5_fibonacci (test_baseline.TestCapgeminiWeek1Baseline.test_exercise_5_fibonacci) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db

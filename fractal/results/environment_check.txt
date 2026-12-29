@@ -1,0 +1,8 @@
+Python 3.12.16
+git version 2.56.1
+Selected Jupyter core packages...
+IPython          : 9.19.1
+ipykernel        : 7.4.0
+ipywidgets       : not installed
+jupyter_client   : 8.10.0
+jupyter_core     : 5.9.1

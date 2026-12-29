@@ -1,0 +1,46 @@
+========================================================================
+QUALCOMM WEEK 1 — DAY 4: COMMAND LINE & FILE NAVIGATION PRACTICE
+Student: PRAVEEN M | Reg No: 7376252AD280 | Dept: AI & DS (II Year)
+========================================================================
+
+[1] Print current sandbox path (pwd) and create nested directories (mkdir -p)
+/tmp/qualcomm_cli_week1_APCDOa
+total 32
+drwx------ 5 antigravity antigravity  4096 Dec 29 03:38 .
+drwxrwxrwt 1 root        root        12288 Dec 29 03:38 ..
+drwxr-xr-x 3 antigravity antigravity  4096 Dec 29 03:38 experiments
+drwxr-xr-x 3 antigravity antigravity  4096 Dec 29 03:38 lab_notes
+drwxr-xr-x 2 antigravity antigravity  4096 Dec 29 03:38 logs
+
+[2] Create sample lab note and baseline log files (cat / echo redirection)
+
+[3] Copy, move, and inspect files (cp, mv, ls -lh, wc -l)
+experiments/baseline/:
+total 4.0K
+-rw-r--r-- 1 antigravity antigravity 279 Dec 29 03:38 safety_copy.txt
+
+lab_notes/week1/:
+total 4.0K
+-rw-r--r-- 1 antigravity antigravity 279 Dec 29 03:38 safety_checklist.txt
+
+logs/:
+total 4.0K
+-rw-r--r-- 1 antigravity antigravity 51 Dec 29 03:38 week1_session.log
+5 lab_notes/week1/safety_checklist.txt
+
+[4] Search text inside files (grep -n) and locate files (find)
+2:1. Use only approved software tools and lab hardware.
+3:2. Never commit API keys, passwords, or private tokens to Git.
+./experiments/baseline/safety_copy.txt
+./lab_notes/week1/safety_checklist.txt
+./logs/week1_session.log
+
+[5] Check file permissions and integrity (stat / sha256sum)
+644 lab_notes/week1/safety_checklist.txt
+9b218bbff74b4d0234b308398e00b15b8b6c1210006c77c0ea6a5fcbc1f123f0  lab_notes/week1/safety_checklist.txt
+9b218bbff74b4d0234b308398e00b15b8b6c1210006c77c0ea6a5fcbc1f123f0  experiments/baseline/safety_copy.txt
+
+[6] Read-only permission check & cleanup note
+Copy matches original byte-for-byte: YES
+Temporary sandbox will be removed cleanly on script exit.
+========================================================================

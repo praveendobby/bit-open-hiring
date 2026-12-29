@@ -1,0 +1,31 @@
+========================================================================
+FRACTAL ANALYTICS — WEEK 1 BASELINE EXECUTION SUMMARY
+Student: PRAVEEN M | Reg No: 7376252AD280 | Dept: AI & DS (II Year)
+========================================================================
+
+[Day 2] Environment Verification
+  - python          : 3.12.16
+  - platform        : Linux-6.18.65-x86_64-with-glibc2.39
+  - git             : /usr/bin/git
+  - jupyter         : /opt/pyenv/versions/3.12.16/bin/jupyter
+  - git_version     : git version 2.56.1
+  - jupyter_version : Selected Jupyter core packages...
+
+[Day 3] Variables, Data Types & I/O
+  - student_name        : 'PRAVEEN M'                  (str)
+  - student_id          : '2025UAD1169'                (str)
+  - days_completed      : 5                            (int)
+  - avg_accuracy        : 0.85                         (float)
+  - environment_ready   : True                         (bool)
+  - sample_scores       : [82, 90, 76, 88, 94]         (list)
+
+[Day 4] Five Conditional & Loop Exercises
+  1. Even/Odd Check       : {3: 'Odd', 8: 'Even', 15: 'Odd', 22: 'Even', 0: 'Even'}
+  2. Reading Categories   : {12.5: 'Low', 45.0: 'Normal', 80.0: 'Normal', 93.2: 'High'}
+  3. Scores > 80          : 4 out of 7
+  4. Running Average      : [82.0, 86.0, 82.67, 84.0, 86.0, 82.5, 82.0]
+  5. Vowel Frequency      : 'Fractal Analytics Data Science' -> {'a': 6, 'e': 2, 'i': 2, 'o': 0, 'u': 0}
+
+[Self-Check Verification Assertions]
+  All 7 baseline assertions PASSED.
+========================================================================

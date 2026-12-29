@@ -1,0 +1,41 @@
+========================================================================
+QUALCOMM SNAPDRAGON AI LAB — WEEK 1 COMPUTING ENVIRONMENT AUDIT
+Student: PRAVEEN M | Reg No: 7376252AD280 | Dept: AI & DS (II Year)
+Captured (UTC): 2026-12-29 03:38:34 UTC
+========================================================================
+Note: Captured on the Linux development environment used for Week 1
+      CLI and OS fundamentals (not a physical Snapdragon NPU board).
+
+[1] Operating System & Kernel
+  OS Platform    : Linux-6.18.65-x86_64-with-glibc2.39
+  System / Arch  : Linux / x86_64
+  Kernel Release : 6.18.65
+
+[2] CPU & Memory Snapshot
+  Logical CPUs   : 4
+  CPU Model      : INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.10GHz
+  total        used        free      shared  buff/cache   available
+  Mem:            15Gi       791Mi        14Gi        14Mi       593Mi        14Gi
+
+[3] Storage Snapshot (Repository Mount)
+  Total Disk     : 97.87 GiB
+  Used Disk      : 8.43 GiB
+  Free Disk      : 84.43 GiB
+
+[4] Approved Developer Tools Verification
+  - python3   : INSTALLED | Python 3.12.16 (/opt/pyenv/versions/3.12.16/bin/python3)
+  - git       : INSTALLED | git version 2.56.1 (/usr/bin/git)
+  - bash      : INSTALLED | GNU bash, version 5.2.21(1)-release (x86_64-pc-linux-gnu) (/usr/bin/bash)
+  - node      : INSTALLED | v22.23.5 (/opt/nvm/current/bin/node)
+  - jupyter   : INSTALLED | jupyter_core     : 5.9.1 (/opt/pyenv/versions/3.12.16/bin/jupyter)
+
+[5] File System Basics — Repository Directory Check
+  Working Repo   : /home/antigravity/praveendobby/bit-open-hiring
+  - [FILE] .gitignore
+  - [FILE] README.md
+  - [DIR ] capgemini
+  - [DIR ] fractal
+  - [DIR ] qualcomm
+  - [DIR ] reports
+  - [DIR ] screenshots
+========================================================================
